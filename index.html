@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#05a832" />
+    <title>JustSnap</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <section class="brand-stage" aria-label="JustSnap application">
+        <div class="phone-shell" data-screen="home">
+          <div class="phone-speaker" aria-hidden="true"></div>
+          <div class="app-screen">
+            <section class="view view-home active" id="view-home" aria-label="Home">
+              <header class="floating-detect">
+                <button class="square-btn" type="button" data-action="back" aria-label="Back">
+                  <span>‹</span>
+                </button>
+                <img src="assets/images/About us 1-Background-JustSnap.jpg" alt="" />
+                <div>
+                  <strong>Iphone 16 Pro Max</strong>
+                  <small>Stored at bag bagasi</small>
+                </div>
+                <button class="confirm-btn" type="button" data-action="mark-packed" aria-label="Confirm item">✓</button>
+              </header>
+
+              <article class="hero-photo">
+                <img src="assets/images/About us 1-Background-JustSnap.jpg" alt="Detected item" />
+                <h1>Item Name</h1>
+              </article>
+
+              <nav class="bag-tabs" aria-label="Bag categories">
+                <button class="pill active" type="button" data-bag="Beg Bagasi">Beg Bagasi</button>
+                <button class="pill" type="button" data-bag="Beg sandang">Beg sandang</button>
+                <button class="pill" type="button" data-bag="Beg Tangan">Beg Tangan</button>
+                <button class="round-add" type="button" data-action="open-add" aria-label="Add item">+</button>
+              </nav>
+
+              <section class="recent-panel">
+                <header>
+                  <h2>Recent Add</h2>
+                  <button class="icon-only" type="button" data-nav="alerts" aria-label="Alerts">
+                    <img src="assets/images/Alert-Icon-JustSnap.png" alt="" />
+                  </button>
+                </header>
+                <div class="item-list" id="recent-list"></div>
+              </section>
+            </section>
+
+            <section class="view view-snap" id="view-snap" aria-label="Snap">
+              <div class="camera-feed">
+                <img src="assets/images/About us 2-Background-JustSnap.jpg" alt="Camera preview" />
+                <div class="scan-frame"></div>
+                <div class="scan-label">
+                  <strong id="scan-label">Ready to snap</strong>
+                  <small id="scan-confidence">AI Object Detection</small>
+                </div>
+              </div>
+              <button class="snap-button" type="button" data-action="scan">
+                <img src="assets/images/Snap-Icon-JustSnap.png" alt="" />
+              </button>
+              <section class="white-sheet compact">
+                <h2>Detected Items</h2>
+                <div class="item-list" id="detected-list"></div>
+              </section>
+            </section>
+
+            <section class="view view-alerts" id="view-alerts" aria-label="Alerts">
+              <section class="alert-sheet">
+                <div id="alert-list"></div>
+              </section>
+            </section>
+
+            <section class="view view-manage" id="view-manage" aria-label="Manage">
+              <section class="white-sheet full">
+                <h2>Manage Bag</h2>
+                <div class="manage-cards" id="manage-bags"></div>
+                <h3>Travel Checklist</h3>
+                <div class="item-list" id="manage-list"></div>
+              </section>
+            </section>
+
+            <section class="view view-history" id="view-history" aria-label="History">
+              <section class="white-sheet full">
+                <h2>History</h2>
+                <div class="timeline" id="history-list"></div>
+              </section>
+            </section>
+
+            <section class="view view-about" id="view-about" aria-label="About us">
+              <section class="about-card">
+                <img src="assets/images/WhiteP-Logo-JustSnap.png" alt="JustSnap" class="about-logo" />
+                <h2>About JustSnap</h2>
+                <p>JustSnap membantu pengguna travel mengimbas, menyusun dan mengingat barang penting sebelum bergerak.</p>
+                <div class="about-grid">
+                  <img src="assets/images/About us 1-Background-JustSnap.jpg" alt="" />
+                  <img src="assets/images/About us 2-Background-JustSnap.jpg" alt="" />
+                  <img src="assets/images/About us 3-Background-JustSnap.jpg" alt="" />
+                </div>
+              </section>
+            </section>
+
+            <nav class="bottom-nav" aria-label="Main navigation">
+              <button class="nav-item active" type="button" data-nav="home" aria-label="Home">
+                <img src="assets/images/Check out-Icon-JustSnap.png" alt="" />
+              </button>
+              <button class="nav-item" type="button" data-nav="snap" aria-label="Snap">
+                <img src="assets/images/Snap-Icon-JustSnap.png" alt="" />
+              </button>
+              <button class="nav-item" type="button" data-nav="alerts" aria-label="Alert">
+                <img src="assets/images/Alert-Icon-JustSnap.png" alt="" />
+              </button>
+              <button class="nav-item" type="button" data-nav="manage" aria-label="Manage">
+                <img src="assets/images/Manage-Icon-JustSnap.png" alt="" />
+              </button>
+              <button class="nav-item" type="button" data-nav="history" aria-label="History">
+                <img src="assets/images/History-Icon-JustSnap.png" alt="" />
+              </button>
+              <button class="nav-item" type="button" data-nav="about" aria-label="About">
+                <img src="assets/images/About us-Icon-JustSnap.png" alt="" />
+              </button>
+            </nav>
+          </div>
+        </div>
+
+        <aside class="desktop-panel">
+          <img src="assets/images/WhiteP-Logo-JustSnap.png" alt="JustSnap" />
+          <h2>AI Travel Packing</h2>
+          <p>Interface web ini mengekalkan rupa mockup telefon dan boleh digunakan pada PC.</p>
+          <div class="desktop-stats">
+            <span><strong id="stat-packed">0</strong> scanned</span>
+            <span><strong id="stat-missing">0</strong> alerts</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <dialog class="add-dialog" id="add-dialog">
+      <form method="dialog" class="dialog-card">
+        <h2>Add Item</h2>
+        <label>
+          Item name
+          <input id="new-name" type="text" placeholder="Passport" />
+        </label>
+        <label>
+          Stored at
+          <select id="new-bag">
+            <option>Beg Bagasi</option>
+            <option>Beg sandang</option>
+            <option>Beg Tangan</option>
+          </select>
+        </label>
+        <div class="dialog-actions">
+          <button type="button" class="ghost" data-action="close-add">Cancel</button>
+          <button type="button" class="solid" data-action="save-item">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
